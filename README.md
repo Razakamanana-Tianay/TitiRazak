@@ -26,25 +26,35 @@ blocks the edit in strict mode when no card approves it.
 Ships as a Claude Code plugin, a stdlib-only Python CLI, an MCP server, and rule
 adapters for OpenCode, Cursor, Windsurf and Copilot.
 
-### Odoo modules
+### [odoo-stack-template](https://github.com/Razakamanana-Tianay/odoo-stack-template)
 
-[**partner_data_import**](https://github.com/Razakamanana-Tianay/portal-odoo)
-Partner enrichment across Sales, POS and Portal: per-partner currency, computed
-sales history and totals, and badge tiers surfaced in the portal layout.
+A template to run Odoo Community and OCA for many customers: one shared base
+image per Odoo version, one small repo per customer. Each customer repo is
+generated with its own CI/CD (test, staging, production), backups with a restore
+test, rollback, and sizing checks that run before anything starts.
 
-[**custom_bom**](https://github.com/Razakamanana-Tianay/custom_bom)
-BOM pricing for Manufacturing: unit price, line subtotals and BOM total computed
-from product sale prices.
+### [raztech-free-apps](https://github.com/Razakamanana-Tianay/raztech-free-apps)
 
-[**patient_management**](https://github.com/Razakamanana-Tianay/Patient-Management)
-Patient records for Odoo 15: models, wizards, reports and access rules.
+Three free Odoo apps, with branches for Odoo 17 to 20:
+
+- **WhatsApp Click to Chat**: a WhatsApp button on quotations, invoices and
+  contacts, and reminders for overdue invoices.
+- **Sale Margin Insights**: margin on every quotation line, and the lowest price
+  that still reaches your target.
+- **PDF Vendor Bill Starter**: supplier PDFs become draft vendor bills.
+
+### On the Odoo Apps store
+
+[WhatsApp Cloud API Inbox](https://apps.odoo.com/apps/modules/19.0/auto_whatsapp_integration) ·
+[Margin Discount Approval](https://apps.odoo.com/apps/modules/19.0/sale_profit_guardian) ·
+[PDF Vendor Bill Import](https://apps.odoo.com/apps/modules/19.0/smart_ocr_document_parser)
 
 ---
 
 ## Stack
 
-Odoo 17/18 · Python · PostgreSQL · OWL / QWeb / XML · Flask
-Factur-X / CII / UBL e-invoicing · WhatsApp Business API · Git · Linux
+Odoo 17 to 20 · Python · PostgreSQL · OWL / QWeb / XML · Flask
+Factur-X / CII / UBL e-invoicing · WhatsApp Business API · Docker · GitHub Actions · Git · Linux
 
 ---
 
